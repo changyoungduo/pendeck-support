@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for Pendeck 1.0.1 and the version 6 AI Assist consent notice.">
+  <title>Pendeck 1.0.1 Privacy Policy</title>
+  <link rel="canonical" href="https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/en/">
+  <link rel="alternate" hreflang="ko" href="https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/">
+  <link rel="alternate" hreflang="en" href="https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/en/">
+  <link rel="stylesheet" href="/pendeck-support/assets/main.css">
+  <style>
+    .policy-table { overflow-x: auto; margin-bottom: 1rem; }
+    .policy-table table { min-width: 36rem; margin-bottom: 0; }
+    .policy-table td { vertical-align: top; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrapper"><a class="site-title" href="/pendeck-support/">Pendeck</a></div>
+  </header>
+  <main class="page-content" data-policy-revision="pendeck-ai-v6-kr-2026-11-30">
+    <div class="wrapper">
+      <article class="post">
+        <header class="post-header"><h1 class="post-title">Pendeck 1.0.1 Privacy Policy</h1></header>
+        <div class="post-content">
+<p><a href="https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/">한국어</a> · <a href="https://changyoungduo.github.io/pendeck-support/privacy/#summary">Privacy policy for 1.0</a></p>
+<p>This policy applies to Pendeck 1.0.1. The AI Assist consent notice is <strong>version 6</strong>.</p>
+<h2 id="ai-assistance">Optional AI Assist</h2>
+
+<p>AI Assist in 1.0.1 is available on iPadOS 27 or later and is off by default. Processing occurs when you have completed the version 6 consent flow and request Widen Context or AI question generation. Widen Context uses candidate text from the card’s page and separately marked answer text to choose the first range to show. AI question generation sends text from the pages you preview, including notes and text boxes in scope, positions, markings, and information needed to generate questions. The app shows you what will be sent before it generates questions. The PDF file, page images, handwriting images, on-device handwriting recognition text, and unique device identifiers stay out of the request. Handwritten markings can affect the priority of source text.</p>
+<p>Your app sends the request over an encrypted connection to Pendeck’s Cloudflare Workers relay. The relay forwards the request to the BizRouter gateway operated by AI3 in Seoul. Widen Context uses GPT-6 Luna and AI question generation uses GPT-6.2 Sol. The relay uses the connection IP address for rate limiting and leaves it, the request UUID, the app authorization header, and cookies out of the model request. Each transfer occurs over HTTPS when you request the feature. BizRouter lists the United States as the transfer country for OpenAI. The actual processing country may vary when the service does not guarantee a processing location.</p>
+<div class="policy-table" role="region" tabindex="0" aria-label="Processors and retention"><table>
+<thead>
+<tr>
+<th>Recipient and privacy contact</th>
+<th>Location and purpose</th>
+<th>Data and retention</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cloudflare, Inc. (U.S. entity, dpo@cloudflare.com)</td>
+<td>Runs the Pendeck relay and forwards requests to BizRouter. Where a connection is received depends on Cloudflare’s network routing.</td>
+<td>Connection IP address, request UUID and consent version, app identification header, and request body. Pendeck’s Worker keeps no copy of request or response bodies.</td>
+</tr>
+<tr>
+<td>AI3 (BizRouter, South Korea, privacy@ai3.kr)</td>
+<td>Its Seoul gateway routes the request to the designated model.</td>
+<td>Text, generation settings, and system instructions. BizRouter keeps billing metadata and says it stores request-processing records for 90 days. Turning off audit logging disables storage of request and response bodies and previews. Organizations that enable body logging can choose a retention period from 30 to 1,095 days. API usage logs default to one year unless the organization chooses another period.</td>
+</tr>
+<tr>
+<td>OpenAI OpCo, LLC (United States, as disclosed by BizRouter, privacy@openai.com)</td>
+<td>Luna selects the context range and Sol generates questions.</td>
+<td>Text, generation settings, and system instructions. BizRouter discloses that it transfers its provider API credential and request data, and lists the service usage period as the retention period. OpenAI’s default API abuse-monitoring logs may include prompts and responses and can be retained for up to 30 days. They may be retained longer when required by law or reasonably necessary to protect its services or a third party from harm. By default, API input and output are excluded from model training.</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://bizrouter.ai/inference-providers">BizRouter processors and international transfers</a> · <a href="https://bizrouter.ai/docs/data-policy">BizRouter data handling</a> · <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI API data controls</a> · <a href="https://openai.com/policies/sub-processor-list/">OpenAI API subprocessors</a></p>
+<h2 id="age-consent">Age and consent</h2>
+
+<p>In South Korea, AI Assist is unavailable to users under 14. For users aged 14 through 18, a parent or legal guardian reads the version 6 notice and gives consent directly on the same iPad. The user then gives their own consent. Pendeck keeps the selected age band, notice revision, consent times, and an on-device consent record reference on the iPad. This process collects no names, exact dates of birth, identity documents, or guardian contact details. Users aged 19 or older give their own version 6 consent. If you decline or turn off AI Assist in Settings, the app stops sending new AI requests. You can continue to widen context and generate questions on the device. To ask about access to or deletion of a request already sent, contact <a href="mailto:pendeck.support@gmail.com">Pendeck Support</a>. We review what information can identify the request and the applicable provider’s policy before explaining the available options.</p>
+<h2>On-device study, iCloud, and support</h2>
+<p>Pendeck keeps your materials, handwriting, masks, cards, questions, and review history on your iPad. Importing, writing, masking, reviewing, and generating questions locally work without AI Assist consent. The system photo picker gives Pendeck only the image you select. Pendeck stores a copy after removing original metadata such as location and capture time. The copy can leave the device when you export or share it, when a backup includes it, or when you enable optional iCloud Sync.</p>
+<p>iCloud Sync is off by default. If enabled, it keeps a copy in the private storage of your own iCloud account through Apple CloudKit, which Pendeck's operator cannot access. When you send a problem report by email, support receives your email address, the report, and any attachments you choose to include. Support uses them to reply and resolve the issue, deletes them within a year after resolution, and accepts requests for earlier deletion.</p>
+<p>The version 6 notice above governs AI Assist in 1.0.1. The following general sections of the 1.0 policy also apply to 1.0.1.</p>
+<ul>
+<li><a href="https://changyoungduo.github.io/pendeck-support/privacy/#what-we-collect">On-device storage, photos and camera, reminders, usage logs, and support email</a></li>
+<li><a href="https://changyoungduo.github.io/pendeck-support/privacy/#icloud-sync">iCloud Sync and managing your iCloud copy</a></li>
+<li><a href="https://changyoungduo.github.io/pendeck-support/privacy/#your-controls">Backups, restore, export, and deleting on-device data</a></li>
+<li><a href="https://changyoungduo.github.io/pendeck-support/privacy/#contact">Privacy contact and support</a></li>
+</ul>
+<h2>Using AI Assist</h2>
+<p>The new processing route in 1.0.1 requires version 6 consent, even if you enabled AI Assist in 1.0. In South Korea, a parent or legal guardian must read the notice and consent directly on the same iPad for users aged 14 through 18. Users under 14 can use the on-device features. If you decline or have not completed the process, you can widen context and generate local questions on the device. The app shows the scope before sending it for AI question generation. Leave material that identifies other people or contains patient information out of the selected scope.</p>
+<p>For AI question generation, the app sends the request when you confirm that scope and choose to send it.</p>
+<p>Send privacy questions and requests to <a href="mailto:pendeck.support@gmail.com">Pendeck Support</a>.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

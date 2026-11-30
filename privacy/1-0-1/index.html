@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pendeck 1.0.1의 개인정보처리방침과 판 6 AI 보조 동의 고지.">
+  <title>Pendeck 1.0.1 개인정보처리방침</title>
+  <link rel="canonical" href="https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/">
+  <link rel="alternate" hreflang="ko" href="https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/">
+  <link rel="alternate" hreflang="en" href="https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/en/">
+  <link rel="stylesheet" href="/pendeck-support/assets/main.css">
+  <style>
+    .policy-table { overflow-x: auto; margin-bottom: 1rem; }
+    .policy-table table { min-width: 36rem; margin-bottom: 0; }
+    .policy-table td { vertical-align: top; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrapper"><a class="site-title" href="/pendeck-support/">Pendeck</a></div>
+  </header>
+  <main class="page-content" data-policy-revision="pendeck-ai-v6-kr-2026-11-30">
+    <div class="wrapper">
+      <article class="post">
+        <header class="post-header"><h1 class="post-title">Pendeck 1.0.1 개인정보처리방침</h1></header>
+        <div class="post-content">
+<p><a href="https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/en/">English</a> · <a href="https://changyoungduo.github.io/pendeck-support/privacy/">1.0 개인정보처리방침</a></p>
+<p>이 방침은 Pendeck 1.0.1에 적용합니다. AI 보조의 동의 고지는 <strong>판 6</strong>입니다.</p>
+<h2 id="ai-assistance">선택 기능 AI 보조</h2>
+
+<p>1.0.1의 AI 보조는 iPadOS 27 이상에서 기본으로 꺼져 있습니다. 사용자가 판 6 동의를 완료한 상태에서 ‘문맥 넓히기’나 AI 문항 만들기를 요청할 때 처리합니다. 문맥 넓히기는 카드가 있는 쪽의 후보 글과 별도로 표시한 정답을 사용해 먼저 보여 줄 범위를 고릅니다. AI 문항 만들기는 사용자가 확인한 쪽의 글, 포함된 메모·글상자, 위치·표시와 문항 생성에 필요한 정보를 보냅니다. 문항 만들기 전에는 보낼 범위를 다시 보여 드립니다. 쪽 이미지, 필기 이미지, 기기에서 손글씨를 인식한 글, PDF 파일, 기기 고유 식별자는 보내지 않습니다. 필기 표시가 있는 위치는 문항의 근거를 고르는 순서에 영향을 줄 수 있습니다.</p>
+<p>앱은 암호화된 연결로 Pendeck의 Cloudflare Workers 중계에 요청을 전달합니다. 중계는 BizRouter(주식회사 AI3)의 서울 게이트웨이에 요청을 전달합니다. 문맥 넓히기는 GPT-6 Luna, AI 문항 만들기는 GPT-6.2 Sol을 사용합니다. 중계는 연결 IP를 요청 수 제한에 사용하며, 앱 연결 IP와 요청 UUID, 앱 인증 헤더, 쿠키는 중계가 모델 요청에 포함하지 않습니다. 전송에는 기능 요청 때마다 HTTPS를 사용합니다. BizRouter가 공개한 OpenAI 이전국은 미국입니다. 처리 위치를 고정하지 않는 서비스에서는 실제 처리 국가가 달라질 수 있습니다.</p>
+<div class="policy-table" role="region" tabindex="0" aria-label="처리 기관과 보관"><table>
+<thead>
+<tr>
+<th>받는 곳·개인정보 문의</th>
+<th>처리 위치와 목적</th>
+<th>처리 항목과 보관</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cloudflare, Inc. (미국 법인, dpo@cloudflare.com)</td>
+<td>Pendeck 중계를 실행하고 요청을 BizRouter로 전달합니다. 연결을 받는 위치는 Cloudflare 네트워크 라우팅에 따라 달라질 수 있습니다.</td>
+<td>앱 연결 IP, 요청 UUID와 동의 판 번호, 앱 구분 헤더, 요청 본문. Pendeck Worker는 요청·응답 본문의 사본을 저장하지 않습니다.</td>
+</tr>
+<tr>
+<td>주식회사 AI3(BizRouter, 대한민국, privacy@ai3.kr)</td>
+<td>서울 게이트웨이에서 요청을 정해진 모델로 라우팅합니다.</td>
+<td>모델 처리에 필요한 글·생성 설정·시스템 지시를 받습니다. 과금 메타데이터를 보관하며 요청 처리 과정 기록은 90일 보관한다고 공개합니다. 본문 감사 로그를 끄면 본문과 미리보기를 저장하지 않습니다. 본문 저장을 켠 조직의 설정 가능 보관 기간은 30일~1,095일이며, 별도로 설정하지 않을 때 API 사용 로그 기본값은 1년입니다.</td>
+</tr>
+<tr>
+<td>OpenAI OpCo, LLC (BizRouter 공시 이전국 미국, privacy@openai.com)</td>
+<td>Luna로 문맥 범위를 고르고 Sol로 문항을 생성합니다.</td>
+<td>글·생성 설정·시스템 지시가 전달됩니다. BizRouter는 자체 API 인증키와 요청 데이터를 모델 제공사에 보낸다고 공시합니다. 공개 이전 표의 보유 기간은 서비스 이용 기간입니다. OpenAI API의 기본 남용 감시 로그에는 요청·응답이 포함될 수 있고 최대 30일 보관합니다. 법령이 요구하거나 자체 서비스 또는 제3자의 피해를 막는 데 합리적으로 필요한 경우 더 오래 보관할 수 있습니다. API 입력·출력은 기본적으로 모델 학습에 사용되지 않습니다.</td>
+</tr>
+</tbody>
+</table></div>
+<p><a href="https://bizrouter.ai/inference-providers">BizRouter의 수탁자·국외 이전 목록</a> · <a href="https://bizrouter.ai/docs/data-policy">BizRouter 데이터 처리 정책</a> · <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI API 데이터 관리</a> · <a href="https://openai.com/ko-KR/policies/sub-processor-list/">OpenAI API 재처리자 목록</a></p>
+<h2 id="age-consent">연령과 동의</h2>
+
+<p>한국에서 만 14세 미만은 AI 보조를 켤 수 없습니다. 만 14세부터 18세까지는 부모 또는 법정대리인이 같은 iPad에서 판 6 안내를 읽고 보호자 동의 화면에서 직접 동의한 다음, 이용자도 판 6에 동의해야 합니다. Pendeck은 선택한 연령 범위, 고지 판, 동의 시각과 기기 안에서만 쓰는 동의 기록 식별값을 기기에 저장합니다. 이름, 정확한 생년월일, 신분증, 보호자 연락처는 이 절차에서 수집하지 않습니다. 만 19세 이상은 판 6 본인 동의로 사용할 수 있습니다. 동의를 거부하거나 설정에서 AI 보조를 끄면 다음 요청부터 전송하지 않습니다. 기기 내에서 문맥 넓히기와 로컬 문항 만들기를 계속 이용할 수 있습니다. 이미 전송한 요청의 확인이나 삭제를 요청하려면 <a href="mailto:pendeck.support@gmail.com">Pendeck 지원</a>에 문의해 주세요. 요청을 식별할 수 있는 정보와 해당 처리 서비스의 정책을 확인해 가능한 조치를 안내합니다.</p>
+<h2>기기 내 학습, 동기화와 지원</h2>
+<p>Pendeck은 자료, 필기, 가림, 카드, 문항 및 복습 기록을 사용자의 iPad에 저장합니다. 가져오기, 필기, 가림, 복습과 로컬 문항 만들기에는 AI 보조 동의가 필요 없습니다. 쪽에 사진을 넣을 때는 시스템 사진 선택기로 고른 이미지의 사본만 보관하며 위치·촬영 시각 등의 원본 메타데이터를 제거합니다. 사진 사본은 사용자가 직접 공유하거나 내보낼 때, 백업에 포함될 때, 또는 선택 기능인 iCloud 동기화를 켤 때 iPad 밖에 저장될 수 있습니다.</p>
+<p>iCloud 동기화는 기본으로 꺼져 있으며, 사용자가 켜면 Apple CloudKit의 본인 비공개 iCloud 저장 공간에 사본을 저장합니다. Pendeck 운영자는 그 자료에 접근할 수 없습니다. 사용자가 문제 보고를 메일로 보내면 지원 담당자가 이메일 주소와 보고 내용 및 선택한 첨부를 받습니다. 답장과 문제 해결에 사용하고, 해결된 뒤 1년 안에 지우며 더 이른 삭제를 요청할 수 있습니다.</p>
+<p>1.0.1의 AI 보조는 위 판 6 고지를 적용합니다. 다음에 연결된 1.0 방침의 일반 항목은 1.0.1에도 적용됩니다.</p>
+<ul>
+<li><a href="https://changyoungduo.github.io/pendeck-support/privacy/#처리하는-정보">기기 저장, 사진·카메라, 알림, 사용 기록과 지원 메일</a></li>
+<li><a href="https://changyoungduo.github.io/pendeck-support/privacy/#icloud-동기화">iCloud 동기화와 iCloud 사본 관리</a></li>
+<li><a href="https://changyoungduo.github.io/pendeck-support/privacy/#사용자가-할-수-있는-것">백업·복원·내보내기·기기 자료 삭제</a></li>
+<li><a href="https://changyoungduo.github.io/pendeck-support/privacy/#개인정보-보호책임자">개인정보 보호책임자</a> 및 <a href="https://changyoungduo.github.io/pendeck-support/privacy/#문의">문의</a></li>
+</ul>
+<h2>AI 보조 이용 안내</h2>
+<p>1.0에서 AI 보조를 켰더라도 1.0.1의 새 처리 경로에는 판 6 동의가 필요합니다. 한국에서 만 14세부터 18세까지는 부모 또는 법정대리인이 같은 iPad에서 설명을 읽고 직접 동의해야 합니다. 만 14세 미만은 기기 내 기능을 쓸 수 있습니다. 동의하지 않거나 아직 절차가 끝나지 않은 경우 기기 내에서 문맥을 넓히고 로컬 문항을 만들 수 있습니다. AI 문항을 생성하기 전에 앱이 전송할 범위를 보여 드립니다. 다른 사람의 식별 정보나 환자 정보가 포함된 자료는 전송 범위에서 빼 주세요.</p>
+<p>AI 문항 만들기는 미리보기에서 보낼 범위를 확인하고 전송을 선택할 때 시작합니다.</p>
+<p>개인정보에 관한 문의와 요청은 <a href="mailto:pendeck.support@gmail.com">Pendeck 지원</a>으로 보내 주세요.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
