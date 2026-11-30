@@ -20,9 +20,10 @@ Pendeck은 **iPad 안에서 동작하는(로컬 우선)** 학습 앱입니다. �
 
 - **AI 보조나 iCloud 동기화를 켜지 않으면 앱이 스스로 보내는 것은 없습니다.** 분석·추적·광고 식별자를 쓰지 않고, 분석·광고 SDK도 없습니다.
   앱에 들어 있는 외부 패키지는 AI 보조만 쓰는 Anthropic의 공개 패키지 `ClaudeForFoundationModels`(Apache-2.0)를 고친
-  사본 하나입니다. 앱에 든 개인정보 매니페스트(`Resources/PrivacyInfo.xcprivacy`)는 추적이 없다고 밝힙니다. AI 보조가
-  공부하는 글을 Anthropic으로 보낼 수 있으므로, 매니페스트는 수집하는 데이터 유형 한 가지를 밝힙니다. '기타 사용자
-  콘텐츠'(보내는 글)이며, 앱 기능을 위한 것이고 사용자와 연결되지 않으며 추적에 쓰지 않습니다. 앱은 기기 식별자를
+  사본 하나입니다. 앱에 든 개인정보 매니페스트(`Resources/PrivacyInfo.xcprivacy`)는 추적이 없다고 밝힙니다. 매니페스트와 App Store 개인정보 표시는
+  앱 기능을 위해 수집할 수 있는 7가지 유형을 밝힙니다. AI 보조를 통해 Anthropic에 보내는 글은 사용자와 연결되지 않는 ‘기타 사용자 콘텐츠’로 표시합니다.
+  사용자가 직접 보내는 문제 보고의 이메일 주소, 고객 지원, 사진 또는 비디오(스크린샷), 제품 상호 작용, 실적 데이터(성능 정보), 기타 진단 데이터는
+  사용자와 연결되는 유형으로 표시합니다. 7가지 모두 추적에 쓰지 않습니다. 앱은 기기 식별자를
   보내지 않습니다. 사용 사유를 밝혀야 하는 API는 세 가지이며 모두 기기 안에서만 씁니다.
   UserDefaults(`CA92.1`, 앱 자체 설정), 파일 시각(`C617.1`, 앱 자체 파일, `3B52.1`, 복원하려고 고른 백업 파일), 디스크
   공간(`E174.1`, 백업을 쓰기 전 남은 공간 확인, `85F4.1`, 백업이 들어가지 않을 때 남은 공간 표시). iCloud 동기화의 자료는
@@ -258,9 +259,10 @@ Your own device backup may also include app data.
 - **The app sends nothing on its own unless you turn on AI Assist or iCloud Sync.** There is no analytics, no tracking, no advertising identifier
   and no analytics or advertising SDK. The app includes one third-party package, a modified copy of Anthropic's
   open-source `ClaudeForFoundationModels` (Apache-2.0), used only by AI Assist. The bundled privacy manifest
-  (`Resources/PrivacyInfo.xcprivacy`) declares no tracking. Because AI Assist can send text you study to
-  Anthropic, it declares one collected data type, "Other User Content" (the text sent), for app functionality,
-  not linked to you and not used for tracking. The app sends no device identifier. It declares three required-reason APIs, all used only on the device:
+  (`Resources/PrivacyInfo.xcprivacy`) declares no tracking. The manifest and App Store privacy label disclose seven data types that may be
+  collected for app functionality. Text sent to Anthropic through AI Assist is disclosed as Other User Content that is not linked to you.
+  For problem reports you choose to send, Email Address, Customer Support, Photos or Videos (screenshots), Product Interaction, Performance Data,
+  and Other Diagnostic Data are disclosed as data linked to you. None of these seven types is used for tracking. The app sends no device identifier. It declares three required-reason APIs, all used only on the device:
   UserDefaults (`CA92.1`, the app's own settings), file timestamps (`C617.1`, the app's own files;
   `3B52.1`, a backup file you pick to restore) and disk space (`E174.1`, checking free space before
   writing a backup; `85F4.1`, showing how much space is free when a backup does not fit). iCloud Sync stores your
