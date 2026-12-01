@@ -7,6 +7,8 @@ permalink: /privacy/
 
 시행일: 2026년 11월 28일
 
+이 방침은 Pendeck 1.0.0에 적용합니다. **1.0.1 개인정보처리방침** · [1.0.1 한국어](https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/) · [1.0.1 English](https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/en/)
+
 ## 요약
 
 Pendeck은 **iPad 안에서 동작하는(로컬 우선)** 학습 앱입니다. 문서·메모·필기·카드·문항·복습 기록은 **사용자의 iPad에**
@@ -243,6 +245,8 @@ Pendeck은 **학습 보조 도구**이며 진단·치료·처방에 쓰는 도�
 # Pendeck Privacy Policy
 
 Effective: November 28, 2026
+
+This policy applies to Pendeck 1.0.0. **Privacy policy for 1.0.1** · [1.0.1 English](https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/en/) · [1.0.1 한국어](https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/)
 
 ## Summary
 

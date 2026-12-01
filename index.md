@@ -7,6 +7,10 @@ permalink: /
 
 시행일: 2026년 11월 26일
 
+**버전별 개인정보처리방침** · [1.0.0](https://changyoungduo.github.io/pendeck-support/privacy/#pendeck-개인정보처리방침) · [1.0.1 한국어](https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/) · [1.0.1 English](https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/en/)
+
+아래 AI 보조 처리 안내는 1.0.0에 적용됩니다. 1.0.1의 AI 보조 동의와 전송 안내는 1.0.1 방침에서 확인할 수 있습니다.
+
 ## 도움 받기
 
 - **문제 보고.** iPad를 흔들거나 설정·백업 → 피드백 → '문제 보고'를 누르세요. 보고에 담기는 내용을 확인하고, 개인적인
@@ -93,6 +97,10 @@ GitHub 이슈 https://github.com/changyoungduo/pendeck-support/issues 로도 받
 # Pendeck Support
 
 Effective: November 26, 2026
+
+**Privacy policy by app version** · [1.0.0](https://changyoungduo.github.io/pendeck-support/privacy/#pendeck-privacy-policy) · [1.0.1 English](https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/en/) · [1.0.1 한국어](https://changyoungduo.github.io/pendeck-support/privacy/1-0-1/)
+
+The AI Assist data handling described below applies to 1.0.0. See the 1.0.1 policy for its consent and data transfer notice.
 
 ## Getting help
 
